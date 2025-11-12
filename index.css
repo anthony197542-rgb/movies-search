@@ -1,0 +1,198 @@
+
+/* Reset some default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9faff;
+  color: #333;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header.navbar {
+  background-color: #6030b1;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+header.navbar .logo img {
+  height: 40px;
+  width: auto;
+}
+header.navbar .links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+header.navbar .links a, header.navbar .links .btn-contact {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+}
+header.navbar .links a:hover, header.navbar .links .btn-contact:hover {
+  color: #bda1ff;
+  background-color: rgba(255,255,255,0.1);
+}
+#landing-page {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+  background: white;
+  max-width: 900px;
+  margin: 2rem auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(96, 48, 177, 0.15);
+  text-align: center;
+}
+#landing-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+#landing-page h2 {
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+  color: #6030b1;
+  font-weight: 700;
+}
+#landing-page h2 span {
+  color: #6030b1;
+}
+.input-wrapper {
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.input-wrapper input[type="text"] {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #6030b1;
+  border-right: none;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+.input-wrapper input[type="text"]:focus {
+  border-color: #8a5fff;
+  box-shadow: 0 0 8px rgba(138, 95, 255, 0.5);
+}
+.input-wrapper button {
+  background-color: #6030b1;
+  border: none;
+  color: white;
+  padding: 0 1.25rem;
+  font-size: 1rem;
+  border-radius: 0 6px 6px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.input-wrapper button:hover {
+  background-color: #8a5fff;
+}
+.input-wrapper button svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  #landing-page {
+    margin: 1rem;
+    padding: 2rem 1rem;
+  }
+}
+  #landing-page h1 {
+    font-size: 1.8rem;
+  }
+  #landing-page h2 {
+    font-size: 1.3rem;
+  }
+  .input-wrapper {
+    max-width: 100;
+  }
+
+/* Fade-in animation for headings */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#landing-page h1 {
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.3s;
+  opacity: 0;
+}
+
+#landing-page h2 {
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.6s;
+  opacity: 0;
+}
+
+/* Scale-up animation on input and button on focus/hover */
+.input-wrapper input[type="text"]:focus,
+.input-wrapper button:hover {
+  animation: scaleUp 0.3s ease forwards;
+}
+
+@keyframes scaleUp {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+  }
+}
+
+
+.animated-container {
+  animation-name: fadeIn;
+  animation-duration: 1500ms;
+  animation-delay: 300ms;
+  animation-fill-mode: both;
+  transition-duration: 1500ms;
+  transition-delay: 300ms;
+  width: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+
